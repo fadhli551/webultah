@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- LOVE BACKGROUND -->
+<div class="love-bg"></div>
+
+<!-- HOME -->
+<section class="state active" id="home">
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="flap"></div>
+    <div class="body"></div>
+  </div>
+  <audio id="music" src="assets/audio/music.mp3"></audio>
+</section>
+
+<!-- AFTER ENVELOPE -->
+<section class="state" id="open">
+  <img src="assets/images/Pita.png" class="orn">
+  <img src="assets/images/Balon.png" class="orn">
+
+  <img src="assets/images/Frame-suratkiri.png" class="frame">
+  <img src="assets/images/Frame-suratkanan.png" class="frame">
+
+  <button onclick="go('menu')">Next</button>
+</section>
+
+<!-- MENU -->
+<section class="state" id="menu">
+  <img src="assets/images/iloveyou.png" class="orn">
+  <img src="assets/images/kamera.png" class="btn" onclick="go('kamera')">
+  <img src="assets/images/amplop.png" class="btn" onclick="go('teks')">
+  <img src="assets/images/kotak.png" class="btn" onclick="go('gift')">
+
+  <p class="note">Don't press next before everything is opened</p>
+  <button onclick="go('end')">Next</button>
+</section>
+
+<!-- KAMERA -->
+<section class="state" id="kamera">
+  <button class="back" onclick="go('menu')">← Back</button>
+
+  <img src="assets/images/bunga1.png" class="orn">
+  <img src="assets/images/pai.png" class="orn">
+  <img src="assets/images/pizza.png" class="orn">
+  <img src="assets/images/bunga2.png" class="orn">
+  <img src="assets/images/kertas.png" class="orn">
+  <img src="assets/images/pesawat.png" class="orn fly">
+  <img src="assets/images/husky.png" class="orn">
+
+  <img src="assets/images/Frame-kiri.png" class="frame">
+  <img src="assets/images/Frame-tengah.png" class="frame">
+  <img src="assets/images/Frame-kanan.png" class="frame">
+</section>
+
+<!-- TEKS -->
+<section class="state" id="teks">
+  <button class="back" onclick="go('menu')">← Back</button>
+
+  <img src="assets/images/kupu-kupu2.png" class="orn float">
+  <img src="assets/images/teks.png" class="orn">
+  <img src="assets/images/bunga3-kiri.png" class="orn">
+  <img src="assets/images/bunga3-kanan.png" class="orn">
+  <img src="assets/images/bunga4-frame.png" class="orn">
+
+  <img src="assets/images/frame-teks.png" class="frame">
+</section>
+
+<!-- GIFT -->
+<section class="state" id="gift">
+  <button class="back" onclick="go('menu')">← Back</button>
+  <img src="assets/images/hadiah.png" class="frame">
+</section>
+
+<!-- END -->
+<section class="state" id="end">
+  <img src="assets/images/ucapan.png" class="frame float">
+</section>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
